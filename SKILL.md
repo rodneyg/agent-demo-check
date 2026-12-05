@@ -5,7 +5,10 @@ description: Check an LLM or agent project before demoing or shipping it. Use wh
 
 # Agent demo check
 
-1. From this skill folder, run `python3 scripts/scan.py <repo>` and read the JSON.
+1. Locate this installed skill directory, then run its scanner on the target repo:
+   `python3 <skill-directory>/scripts/scan.py <repo>` and read the JSON. For example,
+   Claude Code installs it at `.claude/skills/agent-demo-check`; other agents may use
+   their own skill directory. Do not assume the target repo is the current directory.
    The scanner reads files only. Do not install dependencies or run project code.
 2. Open every flagged file at the reported line. Confirm the actual call path,
    client defaults, wrappers, retry limits, error handling, and logging. The scan

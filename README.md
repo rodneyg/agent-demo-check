@@ -7,6 +7,12 @@ Claude confirms findings and reviews the demo documentation before reporting.
 
 ## Install
 
+For the skills.sh directory and compatible agents, install the root skill with:
+
+```sh
+npx skills@1.9.1 add rodneyg/agent-demo-check
+```
+
 For Claude Code, clone the public repository directly into your skills folder:
 
 ```sh
